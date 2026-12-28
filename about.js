@@ -1,9 +1,4 @@
-/* ═══════════════════════════════════════════════
-   CRDF — about.js
-   Handles the About page tab navigation:
-   Who We Are / Why We Exist / Vision & Mission /
-   Governing Body
-   ═══════════════════════════════════════════════ */
+
 (function () {
   const nav = document.querySelector(".tabs-nav");
   if (!nav) return;
@@ -30,9 +25,9 @@
       const shouldShow = panel.id === tab.getAttribute("aria-controls");
       panel.hidden = !shouldShow;
       if (shouldShow) {
-        // restart the fade-in animation each time a panel is shown
+
         panel.style.animation = "none";
-        // eslint-disable-next-line no-unused-expressions
+       
         panel.offsetHeight;
         panel.style.animation = "";
       }
@@ -58,13 +53,14 @@
     });
   });
 
-  // Deep-linking support: #governing-body, #vision-mission, #who-we-are, #why-we-exist
+
  const hashMap = {
   "#who-we-are": "tab-who",
   "#why-we-exist": "tab-why",
   "#vision-mission": "tab-vm",
   "#governing-body": "tab-gov",
-  "#advisory-board": "tab-advisory"
+  "#advisory-board": "tab-advisory",
+  "#legal": "tab-legal"
 };
   const initialTabId = hashMap[window.location.hash] || null;
   const initialTab = initialTabId

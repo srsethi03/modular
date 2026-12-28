@@ -12,10 +12,10 @@
 </head>
 <body>
 
-  <!-- Navbar injected here -->
+
   <div id="navbar-slot"></div>
 
-  <!-- ── CRDF About Page ── -->
+
 <section class="page-hero">
   <div class="hero-circle"></div>
   <div class="page-hero-inner">
@@ -25,10 +25,7 @@
   </div>
 </section>
 
-<!-- ══════════════════════════════════════════════
-     ABOUT TABS — Who We Are / Why We Exist /
-     Vision & Mission / Governing Body / Advisory Board
-══════════════════════════════════════════════ -->
+
 <section class="section bg-white" id="about-tabs">
   <div class="container">
 
@@ -38,7 +35,7 @@
       <p class="tabs-sub">Select a section below to learn more about who we are and how we work.</p>
     </div>
 
-    <!-- Tab Nav -->
+
     <div class="tabs-nav" role="tablist" aria-label="About CRDF sections">
       <button class="tab-btn is-active" role="tab" aria-selected="true" aria-controls="panel-who" id="tab-who" data-tab="who">
         <span class="tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l9-8 9 8"/><path d="M6 10v10h12V10"/></svg></span>
@@ -59,10 +56,10 @@
       <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-advisory" id="tab-advisory" data-tab="advisory" tabindex="-1">
         <span class="tab-icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <!-- Advisor -->
+
             <circle cx="7" cy="7" r="2.2"/>
             <path d="M3.8 18c0-2.6 2-4.8 4.8-4.8S13.4 15.4 13.4 18"/>
-            <!-- Presentation board -->
+         
             <rect x="14.5" y="4.5" width="6" height="5.5" rx="0.5"/>
             <path d="M17.5 10v3"/>
             <path d="M15.5 13h4"/>
@@ -70,13 +67,17 @@
         </span>
         <span>Advisory Board</span>
       </button>
+      <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-legal" id="tab-legal" data-tab="legal" tabindex="-1">
+        <span class="tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+        <span>Legal &amp; Compliance</span>
+      </button>
       <span class="tabs-indicator" aria-hidden="true"></span>
     </div>
 
-    <!-- Panels -->
+
     <div class="tabs-panels">
 
-      <!-- Panel: Who We Are -->
+
       <div class="tab-panel is-active" id="panel-who" role="tabpanel" aria-labelledby="tab-who">
         <div class="two-col">
           <div>
@@ -107,7 +108,7 @@
         </div>
       </div>
 
-      <!-- Panel: Why We Exist -->
+
       <div class="tab-panel" id="panel-why" role="tabpanel" aria-labelledby="tab-why" hidden>
         <div class="two-col">
           <div>
@@ -142,7 +143,6 @@
         </div>
       </div>
 
-      <!-- Panel: Vision & Mission -->
       <div class="tab-panel" id="panel-vm" role="tabpanel" aria-labelledby="tab-vm" hidden>
         <div style="text-align:center;margin-bottom:36px">
           <div class="section-label">Vision &amp; Mission</div>
@@ -162,7 +162,7 @@
         </div>
       </div>
 
-      <!-- Panel: Governing Body -->
+
       <div class="tab-panel" id="panel-gov" role="tabpanel" aria-labelledby="tab-gov" hidden>
         <div style="text-align:center;margin-bottom:36px">
           <div class="section-label">Governing Body</div>
@@ -197,7 +197,7 @@
         </div>
       </div>
 
-      <!-- Panel: Advisory Board -->
+
       <div class="tab-panel" id="panel-advisory" role="tabpanel" aria-labelledby="tab-advisory" hidden>
         <div style="text-align:center;margin-bottom:36px">
           <div class="section-label">Advisory Board</div>
@@ -256,11 +256,78 @@
         </div>
       </div>
 
+
+      <div class="tab-panel" id="panel-legal" role="tabpanel" aria-labelledby="tab-legal" hidden>
+        <div style="text-align:center;margin-bottom:36px">
+          <div class="section-label">Legal &amp; Compliance</div>
+          <h2 class="pf section-h2">Registration and Statutory Documents</h2>
+          <p class="tabs-sub">CRDF is a Section 8 not-for-profit company. Our registration documents are shown here for partners, funders and the public.</p>
+        </div>
+
+        <article class="doc-block">
+          <div class="detail-item" style="background:#f0f2ef;border-left:3px solid #1e6f5c">
+            <h3 class="pf doc-title">Certificate of Incorporation</h3>
+            <div class="detail-val">CIN: U39000OD2026NPL053874</div>
+            <p class="doc-text">Issued by the Ministry of Corporate Affairs on 18 May 2026, recording our incorporation under the Companies Act, 2013.</p>
+          </div>
+          <div class="doc-view" tabindex="0" role="region" aria-label="Certificate of Incorporation">
+            <img src="documents/incorporation.webp" alt="Certificate of Incorporation" loading="lazy">
+          </div>
+        </article>
+
+        <article class="doc-block">
+          <div class="detail-item" style="background:#f0f2ef;border-left:3px solid #0f2d52">
+            <h3 class="pf doc-title">Permanent Account Number (PAN)</h3>
+            <div class="detail-val">PAN: AANCC8562F</div>
+            <p class="doc-text">Our PAN card, issued by the Income Tax Department. The QR code is hidden for security.</p>
+          </div>
+          <div class="doc-view" tabindex="0" role="region" aria-label="Permanent Account Number (PAN)">
+            <img src="documents/pan.webp" alt="Permanent Account Number (PAN)" loading="lazy">
+          </div>
+        </article>
+
+        <article class="doc-block">
+          <div class="detail-item" style="background:#f0f2ef;border-left:3px solid #1e6f5c">
+            <h3 class="pf doc-title">NGO Darpan Registration</h3>
+            <div class="detail-val">Darpan ID: OR/2026/1133231</div>
+            <p class="doc-text">Our registration on the NITI Aayog NGO Darpan portal, generated on 30 June 2026.</p>
+          </div>
+          <div class="doc-view" tabindex="0" role="region" aria-label="NGO Darpan Registration">
+            <img src="documents/darpan.webp" alt="NGO Darpan Registration" loading="lazy">
+          </div>
+        </article>
+
+        <article class="doc-block">
+          <div class="detail-item" style="background:#f0f2ef;border-left:3px solid #0f2d52">
+            <h3 class="pf doc-title">GST Registration Certificate</h3>
+            <div class="detail-val">GSTIN: 21AANCC8562F1ZM</div>
+            <p class="doc-text">Regular registration under Goods and Services Tax in Odisha, valid from 1 September 2026.</p>
+          </div>
+          <div class="doc-view" tabindex="0" role="region" aria-label="GST Registration Certificate">
+            <img src="documents/gst-1.webp" alt="GST Registration Certificate, page 1" loading="lazy">
+            <img src="documents/gst-2.webp" alt="GST Registration Certificate, page 2" loading="lazy">
+            <img src="documents/gst-3.webp" alt="GST Registration Certificate, page 3" loading="lazy">
+          </div>
+        </article>
+
+        <article class="doc-block">
+          <div class="detail-item" style="background:#f0f2ef;border-left:3px solid #1e6f5c">
+            <h3 class="pf doc-title">Udyam Registration Certificate</h3>
+            <div class="detail-val">UDYAM-OD-19-0168260</div>
+            <p class="doc-text">Registered with the Ministry of MSME as a micro enterprise in services on 18 June 2026. Some personal details are hidden.</p>
+          </div>
+          <div class="doc-view" tabindex="0" role="region" aria-label="Udyam Registration Certificate">
+            <img src="documents/udyam-1.webp" alt="Udyam Registration Certificate, page 1" loading="lazy">
+            <img src="documents/udyam-2.webp" alt="Udyam Registration Certificate, page 2" loading="lazy">
+          </div>
+        </article>
+      </div>
+
     </div>
   </div>
 </section>
 
-<!-- CTA -->
+
 <section class="cta-section">
   <div class="cta-inner reveal">
     <h2 class="pf cta-h2">Connect With CRDF</h2>
@@ -272,7 +339,7 @@
   </div>
 </section>
 
-  <!-- Footer injected here -->
+
   <div id="footer-slot"></div>
 
   <script src="shared.js"></script>
